@@ -1,0 +1,31 @@
+<div style="background: var(--surface-1); border-radius: 16px; padding: 1.5rem; max-width: 420px; margin: 0 auto;">
+
+  <div style="display:flex; align-items:center; gap:10px; margin-bottom: 1.5rem;">
+    <i class="ti ti-arrow-left" style="font-size:20px; color:var(--text-secondary);" aria-hidden="true"></i>
+    <p style="font-size:16px; font-weight:500; margin:0;">Send money</p>
+  </div>
+
+  <label style="font-size:13px; color:var(--text-secondary); display:block; margin-bottom:6px;">Send to</label>
+  <input type="text" placeholder="Enter email or username" value="jane@test.com" style="width:100%; margin-bottom:1.25rem;"/>
+
+  <label style="font-size:13px; color:var(--text-secondary); display:block; margin-bottom:6px;">Amount</label>
+  <input type="number" placeholder="0.00" value="200" style="width:100%; font-size:20px; margin-bottom:8px;"/>
+  <p style="font-size:12px; color:var(--text-muted); margin:0 0 1.25rem;">Available balance: &#8377;2,450.00</p>
+
+  <label style="font-size:13px; color:var(--text-secondary); display:block; margin-bottom:6px;">Note (optional)</label>
+  <input type="text" placeholder="What's this for?" style="width:100%; margin-bottom:1.5rem;"/>
+
+  <div style="background: var(--surface-2); border-radius: 12px; border: 0.5px solid var(--border); padding: 1rem 1.25rem; margin-bottom:1.5rem;">
+    <div style="display:flex; justify-content:space-between; font-size:13px; margin-bottom:6px;">
+      <span style="color:var(--text-secondary);">Sending</span>
+      <span>&#8377;200.00</span>
+    </div>
+    <div style="display:flex; justify-content:space-between; font-size:13px;">
+      <span style="color:var(--text-secondary);">Balance after</span>
+      <span>&#8377;2,250.00</span>
+    </div>
+  </div>
+
+  <button style="width:100%; padding:12px 0; font-size:15px; font-weight:500; background: var(--fill-primary); color: var(--on-primary); border:none;" onclick="sendPrompt('Show me the success and insufficient balance states for sending money')">Send &#8377;200.00</button>
+
+</div>

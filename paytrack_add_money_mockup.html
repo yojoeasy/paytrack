@@ -1,0 +1,35 @@
+<div style="background: var(--surface-1); border-radius: 16px; padding: 1.5rem; max-width: 420px; margin: 0 auto;">
+
+  <div style="display:flex; align-items:center; gap:10px; margin-bottom: 1.5rem;">
+    <i class="ti ti-arrow-left" style="font-size:20px; color:var(--text-secondary);" aria-hidden="true"></i>
+    <p style="font-size:16px; font-weight:500; margin:0;">Add money</p>
+  </div>
+
+  <p style="font-size:13px; color:var(--text-secondary); margin:0 0 8px;">Current balance</p>
+  <p style="font-size:20px; font-weight:500; margin:0 0 1.5rem;">&#8377;2,450.00</p>
+
+  <label style="font-size:13px; color:var(--text-secondary); display:block; margin-bottom:6px;">Amount to add</label>
+  <input type="number" placeholder="0.00" value="500" style="width:100%; font-size:20px; margin-bottom:1.25rem;"/>
+
+  <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap:8px; margin-bottom:1.5rem;">
+    <button style="padding:8px 0; font-size:13px;">&#8377;100</button>
+    <button style="padding:8px 0; font-size:13px;">&#8377;500</button>
+    <button style="padding:8px 0; font-size:13px;">&#8377;1000</button>
+    <button style="padding:8px 0; font-size:13px;">&#8377;2000</button>
+  </div>
+
+  <div style="background: var(--surface-2); border-radius: 12px; border: 0.5px solid var(--border); padding: 1rem 1.25rem; margin-bottom:1.5rem;">
+    <p style="font-size:13px; font-weight:500; margin:0 0 10px;">Payment method</p>
+    <div style="display:flex; align-items:center; gap:10px;">
+      <i class="ti ti-credit-card" style="font-size:20px; color:var(--text-secondary);" aria-hidden="true"></i>
+      <div style="flex:1;">
+        <p style="font-size:14px; margin:0;">Card ending 4242</p>
+        <p style="font-size:12px; color:var(--text-muted); margin:0;">Simulated for demo</p>
+      </div>
+      <i class="ti ti-chevron-down" style="font-size:16px; color:var(--text-muted);" aria-hidden="true"></i>
+    </div>
+  </div>
+
+  <button style="width:100%; padding:12px 0; font-size:15px; font-weight:500; background: var(--fill-primary); color: var(--on-primary); border:none;" onclick="sendPrompt('Show me what happens after confirming add money, like a success state')">Confirm and add money</button>
+
+</div>
